@@ -1,0 +1,41 @@
+.skills {
+  padding: 40px;
+}
+
+.skills h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.skills-courses {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.skill-card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background: white;
+}
+
+.skill-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.title {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.price {
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.rating {
+  font-size: 16px;
+}

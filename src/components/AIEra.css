@@ -1,0 +1,13 @@
+.ai-era {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: #111;
+  color: white;
+  border-radius: 16px;
+  margin: 40px;
+}
+
+.ai-era img {
+  border-radius: 12px;
+}

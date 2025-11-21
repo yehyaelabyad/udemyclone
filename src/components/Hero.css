@@ -1,0 +1,28 @@
+.hero {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  background: #f7f7f7;
+}
+
+.hero-left {
+  max-width: 450px;
+}
+
+.hero-left h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+.hero-img {
+  width: 45%;
+  border-radius: 8px;
+}

@@ -1,0 +1,30 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.search {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+.login,
+.signup {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.signup {
+  background: #000;
+  color: #fff;
+}
